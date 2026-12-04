@@ -1,243 +1,158 @@
-&#x20;\<div align="center">
+<div align="center">
 
-# ANDRÉS TEJADA
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,50:101B35,100:0066CC&height=180&section=header&text=Building%20Secure%20Digital%20Solutions&fontSize=27&fontColor=FFFFFF&fontAlignY=42&desc=Software%20Development%20%E2%80%A2%20Post-Quantum%20Cryptography%20%E2%80%A2%20AI&descSize=13&descAlignY=63" width="100%" alt="Building Secure Digital Solutions" />
 
-### FRONTEND DEVELOPER · POST-QUANTUM CRYPTOGRAPHY · AI ENGINEERING
+### ANDRÉS TEJADA
+**Software Developer · Post-Quantum Cryptography · AI Engineering**
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080B16,50:101B35,100:0066CC&height=180&section=header&text=Building%20Secure%20Digital%20Solutions&fontSize=27&fontColor=FFFFFF&fontAlignY=42&desc=Web%20Development%20%E2%80%A2%20Post-Quantum%20Cryptography%20%E2%80%A2%20AI&descSize=13&descAlignY=63](https://capsule-render.vercel.app/api?type=waving\&color=0:080B16,50:101B35,100:0066CC\&height=180\&section=header\&text=Building%20Secure%20Digital%20Solutions\&fontSize=27\&fontColor=FFFFFF\&fontAlignY=42\&desc=Web%20Development%20%E2%80%A2%20Post-Quantum%20Cryptography%20%E2%80%A2%20AI\&descSize=13\&descAlignY=63)" width="100%" alt="Andrés Tejada - Technology and Software Development"/>
+Desarrollo de software, criptografía poscuántica e integración de tecnologías inteligentes.
 
-
-\
-
-
-\<br/>
-
-**Desarrollo de aplicaciones web, soluciones criptográficas resistentes a la computación cuántica y sistemas inteligentes.**
-
-\</div>
+</div>
 
 ---
 
-## 👨‍💻 Sobre mí
+## 👨‍💻 Perfil profesional
 
-Soy desarrollador de software enfocado en la construcción de soluciones digitales, con especial interés en la **criptografía poscuántica (PQC)**, el desarrollo frontend y la integración de inteligencia artificial.
+Soy desarrollador de software enfocado en la creación de aplicaciones y soluciones digitales. Mis principales áreas de interés son el desarrollo web, la criptografía poscuántica (PQC) y la integración de inteligencia artificial.
 
-Trabajo con JavaScript y Node.js para desarrollar aplicaciones que incorporan mecanismos criptográficos modernos, particularmente los estándares ML-KEM (FIPS 203) y ML-DSA (FIPS 204), publicados por el NIST.
+Trabajo con **JavaScript** y **Node.js**, desarrollando implementaciones prácticas de algoritmos criptográficos modernos, especialmente los estándares **ML-KEM (FIPS 203)** y **ML-DSA (FIPS 204)** del NIST.
 
-Mi enfoque combina desarrollo de interfaces, lógica de aplicaciones, integración de servicios y tecnologías de seguridad emergentes.
-
-También cuento con experiencia en atención al cliente y operaciones, lo que me permite comprender las necesidades de los usuarios y traducir problemas reales en soluciones tecnológicas.
-
-**Mi objetivo: construir aplicaciones modernas, inteligentes y preparadas para los desafíos de seguridad del futuro.**
+Me interesa construir soluciones que integren seguridad, funcionalidad e interoperabilidad, explorando tecnologías emergentes y aplicándolas a problemas concretos. También cuento con experiencia en atención al cliente y operaciones, una trayectoria que complementa mi enfoque técnico con comprensión de procesos, necesidades de usuarios y resolución de problemas.
 
 ---
 
-## 🔐 Especialización en criptografía poscuántica
+## 🔐 Criptografía poscuántica (PQC)
 
-\<div align="center">
+<p align="left">
+  <img src="https://img.shields.io/badge/POST--QUANTUM_CRYPTOGRAPHY-PQC-00D4FF?style=for-the-badge&logo=shieldsdotio&logoColor=white" alt="Post-Quantum Cryptography" />
+  <img src="https://img.shields.io/badge/NIST-FIPS%20203%20%7C%20ML--KEM-080B16?style=for-the-badge&color=101B35" alt="ML-KEM FIPS 203" />
+  <img src="https://img.shields.io/badge/NIST-FIPS%20204%20%7C%20ML--DSA-080B16?style=for-the-badge&color=0066CC" alt="ML-DSA FIPS 204" />
+</p>
 
-\<img src="[https://img.shields.io/badge/POST--QUANTUM_CRYPTOGRAPHY-PQC-00D4FF?style=for-the-badge&logo=shieldsdotio&logoColor=white](https://img.shields.io/badge/POST--QUANTUM_CRYPTOGRAPHY-PQC-00D4FF?style=for-the-badge\&logo=shieldsdotio\&logoColor=white)"/>
+La criptografía poscuántica comprende algoritmos criptográficos diseñados para resistir ataques de computadores cuánticos y proteger la seguridad de la información frente a futuras capacidades computacionales. Mi enfoque está en el estudio, implementación e integración de algoritmos PQC en aplicaciones desarrolladas con JavaScript y Node.js.
 
-\</div>
+### Estándares NIST
 
-La computación cuántica representa nuevos desafíos para los sistemas criptográficos tradicionales. La criptografía poscuántica introduce algoritmos diseñados para resistir ataques de computadores cuánticos suficientemente potentes.
+| ML-KEM (FIPS 203) | ML-DSA (FIPS 204) |
+| :--- | :--- |
+| **Module-Lattice-Based Key-Encapsulation Mechanism**<br>Mecanismo de encapsulación de claves basado en retículos modulares.<br><br>**Operaciones principales:**<br>• Generación de pares de claves<br>• Encapsulación de claves<br>• Desencapsulación de claves<br>• Establecimiento de secretos compartidos<br>• Integración en aplicaciones<br><br>[Documentación oficial NIST →](https://csrc.nist.gov/pubs/fips/203/final) | **Module-Lattice-Based Digital Signature Algorithm**<br>Algoritmo de firma digital basado en retículos modulares.<br><br>**Operaciones principales:**<br>• Generación de pares de claves<br>• Creación de firmas digitales<br>• Verificación de firmas<br>• Autenticidad e integridad de datos<br>• Integración en aplicaciones<br><br>[Documentación oficial NIST →](https://csrc.nist.gov/pubs/fips/204/final) |
 
-Mi trabajo se enfoca en comprender e implementar estándares criptográficos poscuánticos en aplicaciones desarrolladas con JavaScript y Node.js.
+### Implementación y desarrollo
 
-### Algoritmos y estándares
-
-\<table> \<tr> \<td width="50%" valign="top">
-
-### ML-KEM
-
-**FIPS 203**
-
-Module-Lattice-Based Key-Encapsulation Mechanism.
-
-- Encapsulación de claves.
-- Desencapsulación de claves.
-- Establecimiento de secretos compartidos.
-- Integración en aplicaciones.
-- Comprensión de criptografía basada en retículos modulares.
-
-**Estándar NIST**
-
-[Documentación oficial](https://csrc.nist.gov/pubs/fips/203/final)
-
-\</td>
-\<td width="50%" valign="top">
-
-### ML-DSA
-
-**FIPS 204**
-
-Module-Lattice-Based Digital Signature Algorithm.
-
-- Generación de claves.
-- Firmas digitales.
-- Verificación de firmas.
-- Integridad y autenticidad de documentos.
-- Integración en aplicaciones.
-
-**Estándar NIST**
-
-[Documentación oficial](https://csrc.nist.gov/pubs/fips/204/final)
-
-\</td>
-\</tr>
-\</table>
-
-### Aplicaciones prácticas
-
-- Integración de algoritmos poscuánticos en aplicaciones JavaScript.
-- Desarrollo de servicios criptográficos con Node.js.
-- Implementación de operaciones de encapsulación y desencapsulación.
-- Firma y verificación de datos digitales.
-- Experimentación y evaluación de implementaciones criptográficas.
-- Desarrollo de herramientas de demostración y laboratorios PQC.
-
-### Ecosistema de investigación
-
-
-
-\
-
+- Implementación práctica de operaciones **ML-KEM** y **ML-DSA**.
+- Integración de funcionalidades criptográficas con JavaScript y Node.js.
+- Gestión de claves y secretos compartidos.
+- Firma y verificación de información digital.
+- Experimentación con bibliotecas y herramientas criptográficas.
+- Pruebas funcionales y evaluación de implementaciones.
 
 ---
 
 ## ⚙️ Stack tecnológico
 
-### Desarrollo web
+> Ajusta o agrega los badges según las herramientas exactas que uses en cada repositorio.
 
-
-
-
-\
-
-
-### Criptografía y seguridad
-
-
-
-\
-
-
-### Inteligencia artificial y automatización
-
-
-\
-
+- **Lenguajes y Entornos:** JavaScript · TypeScript · HTML5 · CSS3 · Node.js
+- **Criptografía y Seguridad:** ML-KEM (FIPS 203) · ML-DSA (FIPS 204) · Open Quantum Safe (`liboqs`)
+- **IA y Automatización:** Agentes de IA · Integración de APIs · Automatización de flujos
+- **Herramientas:** Git · GitHub · Linux
 
 ---
 
 ## 🤖 Inteligencia artificial y automatización
 
-Desarrollo soluciones digitales que aprovechan la inteligencia artificial para optimizar procesos, mejorar la atención al cliente y reducir tareas repetitivas.
+Exploro la integración de inteligencia artificial en aplicaciones y procesos digitales para mejorar la eficiencia, automatizar tareas y desarrollar experiencias de usuario más funcionales.
 
-| Área             | Soluciones                                     |
-| ---------------- | ---------------------------------------------- |
-| Agentes de IA    | Asistentes inteligentes y chatbots             |
-| Automatización   | Flujos de trabajo y procesos digitales         |
-| Integraciones    | APIs, formularios y herramientas empresariales |
-| Atención digital | Gestión de consultas y seguimiento             |
-| Desarrollo web   | Interfaces para servicios inteligentes         |
-
----
-
-## 🚀 Proyectos y áreas de desarrollo
-
-### 01 — QuantumShield
-
-**Laboratorio de criptografía poscuántica**
-
-Plataforma de experimentación e integración de algoritmos criptográficos modernos.
-
-- ML-KEM (FIPS 203).
-- ML-DSA (FIPS 204).
-- Gestión de operaciones criptográficas.
-- Pruebas de firma y verificación.
-- Integración mediante JavaScript y Node.js.
-
-### 02 — PQC Digital Signature
-
-**Sistema de firma digital poscuántica**
-
-Aplicación orientada a la autenticación e integridad de documentos digitales mediante ML-DSA.
-
-- Generación de claves.
-- Firma de documentos.
-- Verificación criptográfica.
-- Validación de integridad.
-
-### 03 — Web & AI Solutions
-
-**Desarrollo de soluciones digitales inteligentes**
-
-- Sitios web y aplicaciones.
-- Interfaces modernas y responsive.
-- Agentes de inteligencia artificial.
-- Integración de APIs.
-- Automatización de procesos.
+| Área | Aplicación |
+| :--- | :--- |
+| **Agentes de IA** | Asistentes inteligentes y sistemas conversacionales |
+| **Automatización** | Optimización de flujos de trabajo |
+| **Integración de APIs** | Comunicación entre servicios y aplicaciones |
+| **Atención digital** | Gestión de consultas y seguimiento |
+| **Desarrollo web** | Interfaces para herramientas inteligentes |
 
 ---
 
-## 🧠 Filosofía de desarrollo
+## 🚀 Proyectos y líneas de desarrollo
 
-Creo en una ingeniería de software orientada a soluciones reales.
+Estas son algunas de las áreas en las que enfoco mi trabajo y desarrollo técnico:
 
-Mi enfoque se fundamenta en:
+### 01. QuantumShield — Laboratorio de criptografía poscuántica
+Concepto de plataforma para experimentar con algoritmos poscuánticos e integrar operaciones criptográficas en aplicaciones.
+- **ML-KEM (FIPS 203)** y **ML-DSA (FIPS 204)**
+- Operaciones de encapsulación y desencapsulación
+- Generación y gestión de claves, y pruebas de firma y verificación
+- Integración con JavaScript y Node.js
 
-- **Seguridad:** incorporar buenas prácticas desde el diseño.
-- **Innovación:** explorar tecnologías emergentes.
-- **Eficiencia:** automatizar procesos y reducir complejidad.
-- **Interoperabilidad:** desarrollar soluciones integrables.
-- **Aprendizaje continuo:** investigar y experimentar con nuevas tecnologías.
+### 02. PQC Digital Signature — Firma digital con criptografía poscuántica
+Línea de desarrollo orientada a la autenticidad e integridad de documentos digitales mediante ML-DSA.
+- Generación de claves criptográficas
+- Firma de documentos y verificación de firmas
+- Validación de integridad e integración en aplicaciones web
+
+### 03. Web & AI Solutions — Aplicaciones web y soluciones inteligentes
+Desarrollo de soluciones digitales que combinan interfaces web, servicios backend e inteligencia artificial.
+- Aplicaciones web e interfaces *responsive*
+- Integración de APIs y automatización de procesos
+- Asistentes y agentes de IA
 
 ---
 
-## 📚 Referencias técnicas
+## 🧠 Enfoque de desarrollo
 
-| Organización / Proyecto                                              | Área                      |
-| -------------------------------------------------------------------- | ------------------------- |
-| [NIST](https://www.nist.gov/)                                        | Estándares criptográficos |
-| [NIST PQC](https://csrc.nist.gov/projects/post-quantum-cryptography) | Criptografía poscuántica  |
-| [Open Quantum Safe](https://openquantumsafe.org/)                    | Implementaciones PQC      |
-| [Node.js](https://nodejs.org/)                                       | Desarrollo backend        |
-| [MDN](https://developer.mozilla.org/)                                | Desarrollo web            |
+Mi trabajo se orienta a cinco principios:
+
+- **Seguridad:** Considerar la protección de la información desde el diseño.
+- **Innovación:** Investigar y aplicar tecnologías emergentes.
+- **Interoperabilidad:** Construir soluciones capaces de integrarse con otros sistemas.
+- **Eficiencia:** Optimizar procesos y reducir complejidad.
+- **Aprendizaje continuo:** Fortalecer conocimientos mediante experimentación y desarrollo práctico.
 
 ---
 
-## 📊 GitHub
+## 📚 Recursos y documentación técnica
 
-\<div align="center">
+| Recurso | Especialidad |
+| :--- | :--- |
+| [NIST Post-Quantum Cryptography](https://csrc.nist.gov/projects/post-quantum-cryptography) | Estándares y publicaciones técnicas |
+| [FIPS 203 — ML-KEM](https://csrc.nist.gov/pubs/fips/203/final) | Encapsulación de claves |
+| [FIPS 204 — ML-DSA](https://csrc.nist.gov/pubs/fips/204/final) | Firmas digitales |
+| [Open Quantum Safe](https://openquantumsafe.org/) | Herramientas e implementaciones PQC |
+| [liboqs](https://github.com/open-quantum-safe/liboqs) | Biblioteca de algoritmos poscuánticos |
+| [Node.js](https://nodejs.org/docs/) | Documentación de JavaScript en servidor |
+| [MDN Web Docs](https://developer.mozilla.org/) | Tecnologías web |
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Metzeldor&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Metzeldor\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub statistics"/>
+---
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Metzeldor&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Metzeldor\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used programming languages"/>
+## 📊 Actividad en GitHub
 
-\<img width="90%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Metzeldor&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Metzeldor\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak"/>
+<div align="center">
 
-\</div>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Metzeldor&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Metzeldor&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+
+<br />
+
+<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=Metzeldor&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
 
 ---
 
 ## 📬 Contacto y colaboración
 
-Estoy interesado en proyectos relacionados con:
+Estoy interesado en colaborar en proyectos relacionados con:
 
-- Desarrollo de aplicaciones web.
-- Integración de criptografía poscuántica.
-- Implementación de ML-KEM y ML-DSA.
-- Ciberseguridad y tecnologías emergentes.
-- Inteligencia artificial y automatización.
+- Desarrollo de aplicaciones web
+- Criptografía poscuántica e implementación de ML-KEM y ML-DSA
+- Seguridad de aplicaciones
+- Inteligencia artificial y automatización
+- Investigación y experimentación tecnológica
 
-\<div align="center">
+<div align="center">
 
+**Cali, Colombia** · Proyectos y colaboraciones remotas
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0066CC,50:101B35,100:080B16&height=110&section=footer" width="100%" alt="Footer" />
 
-**Cali, Colombia · Disponible para proyectos y colaboraciones remotas.**
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0066CC,50:101B35,100:080B16&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0066CC,50:101B35,100:080B16\&height=110\&section=footer)" width="100%" alt="Footer"/>
-
-\</div>
-
+</div>
